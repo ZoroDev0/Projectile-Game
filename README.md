@@ -2,7 +2,7 @@
 
 A physics-based educational game that helps students understand projectile motion through interactive simulation and engaging gameplay.
 
-![Game Preview](frontend/assets/demo.mov)
+![Game Preview](frontend/assets/Home.png)
 
 ## 🚀 Features
 
